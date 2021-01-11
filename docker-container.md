@@ -38,4 +38,14 @@ ubuntu:14.04
 ```
 docker volume create --name myvolume
 docker volume ls
+
+docker run -i -t --name myvolume_1 -v myvolume:/root/ ubuntu:14.04
+echo hello, volume! >> /root/volume
+docker run -i -t --name myvolume_2 -v myvolume:/root/ ubuntu:14.04
+cat /root/volume
+
+// check volume info
+docker inspect --type volume myvolume
+// remove all unused volume
+docker volume prune
 ```
