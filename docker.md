@@ -61,5 +61,10 @@ apt-get install apache2 -y
 service apache2 start
 ```
 
+### enter docker container
+```
+ docker exec -it test-comment-assistant bash
+```
+
 
 
