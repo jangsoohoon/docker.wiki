@@ -28,6 +28,8 @@ we can check those of container by using the dangling = true
 docker image -f dangling=true
 ``` 
 
+[docker image 다양한 삭제 방법](https://velog.io/@soonbee/docker-image%EB%A5%BC-%EC%82%AD%EC%A0%9C%ED%95%98%EB%8A%94-%EB%8B%A4%EC%96%91%ED%95%9C-%EB%B0%A9%EB%B2%95%EB%93%A4)
+
 ### docker save
 sometimes we need to save an image as a binary. So in this case we can use docker save. this will save including commend of the container, image name, tag.
 ```
